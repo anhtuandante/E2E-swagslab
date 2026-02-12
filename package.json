@@ -1,0 +1,25 @@
+{
+  "name": "mcp-shopee",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "playwright test --reporter=html,json",
+    "test:headed": "playwright test --headed",
+    "test:desktop": "playwright test --project=Chrome-Desktop",
+    "test:mobile": "playwright test --project=Mobile-Safari-Slow3G",
+    "test:visual": "playwright test tests/visual_regression.spec.ts",
+    "test:resilient": "playwright test tests/resilient_flow.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
